@@ -5,7 +5,7 @@
 [Website](https://www.gencto.uk) · [pub.dev](https://pub.dev/publishers/gencto.uk) · [LinkedIn](https://www.linkedin.com/in/gencto) · [Email](mailto:info@gencto.uk)
 
 <p>
-  <img src="https://skillicons.dev/icons?i=rust,dart,flutter,ts,react,nextjs,nodejs,nestjs,py,docker,kubernetes,aws,gitlab&perline=12" alt="Tech stack: Rust, Dart, Flutter, TypeScript, React, Next.js, Node.js, NestJS, Python, Docker, Kubernetes, AWS, GitLab" />
+  <img src="https://skillicons.dev/icons?i=rust,dart,flutter,ts,react,nextjs,nodejs,nestjs,py,docker,kubernetes,aws,gitlab&perline=12" alt="Tech stack: Rust, C, Dart, Flutter, TypeScript, React, Next.js, Node.js, NestJS, Python, Docker, Kubernetes, AWS, GitLab" />
 </p>
 
 ---
